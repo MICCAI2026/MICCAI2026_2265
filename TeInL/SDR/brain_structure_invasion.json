@@ -1,0 +1,349 @@
+{
+    "Frontal Pole": {
+      "Shape": "Distorted or expanded, with loss of the typical rounded or teardrop contour",
+      "Location": "Anterior tip of the frontal lobe; anatomical position remains unchanged despite infiltration",
+      "Intensity Profile": "Heterogeneous signal, hypointense on T1, hyperintense on T2/FLAIR, with blurring of gray–white boundaries"
+    },
+    "Insular Cortex": {
+      "Shape": "Curved triangular contour replaced by irregular, expanded margins",
+      "Location": "Deep within the lateral sulcus between frontal, parietal, and temporal opercula; position unchanged",
+      "Intensity Profile": "Heterogeneous T2/FLAIR hyperintensity and T1 hypointensity, loss of gray–white interface, possible patchy enhancement"
+    },
+    "Superior Frontal Gyrus": {
+      "Shape": "Expanded or distorted, with irregular cortical margins",
+      "Location": "Dorsomedial frontal lobe, superior to the superior frontal sulcus; position unchanged",
+      "Intensity Profile": "T2/FLAIR hyperintensity with cortical replacement, T1 hypointensity, gray–white differentiation lost in affected regions"
+    },
+    "Middle Frontal Gyrus": {
+      "Shape": "Cortical ribbon distorted or expanded, margins irregular",
+      "Location": "Lateral frontal lobe between superior and inferior frontal sulci; position unchanged",
+      "Intensity Profile": "T2/FLAIR hyperintensity, T1 hypointensity, loss of gray–white distinction, patchy enhancement may be present"
+    },
+    "Inferior Frontal Gyrus, pars triangularis": {
+      "Shape": "Distorted triangular shape, margins irregular, cortex expanded",
+      "Location": "Inferior frontal gyrus, anterior to pars opercularis; anatomical position maintained",
+      "Intensity Profile": "T2/FLAIR hyperintensity, T1 hypointensity, loss of gray–white differentiation, possible heterogeneous enhancement"
+    },
+    "Inferior Frontal Gyrus, pars opercularis": {
+      "Shape": "Cortical contour distorted and expanded, margins irregular",
+      "Location": "Inferior frontal gyrus, posterior to pars triangularis; anatomical position maintained",
+      "Intensity Profile": "T2/FLAIR hyperintensity, T1 hypointensity, gray–white differentiation disrupted, possible enhancement"
+    },
+    "Precentral Gyrus": {
+      "Shape": "Expanded or irregular, with distorted cortical ribbon",
+      "Location": "Immediately anterior to the central sulcus; position unchanged",
+      "Intensity Profile": "T2/FLAIR hyperintensity, T1 hypointensity, blurring of gray–white boundaries, possible patchy enhancement"
+    },
+    "Temporal Pole": {
+      "Shape": "Rounded or tapered pole expanded, margins irregular",
+      "Location": "Anterior tip of the temporal lobe; anatomical position unchanged",
+      "Intensity Profile": "T2/FLAIR hyperintensity, T1 hypointensity, gray–white differentiation partially lost, possible heterogeneous enhancement"
+    },
+    "Superior Temporal Gyrus, anterior division": {
+      "Shape": "Cortical ribbon distorted and irregular",
+      "Location": "Anterior portion of the superior temporal gyrus; anatomical location preserved",
+      "Intensity Profile": "T2/FLAIR hyperintensity, T1 hypointensity, loss of normal gray–white differentiation"
+    },
+    "Superior Temporal Gyrus, posterior division": {
+      "Shape": "Distorted cortical outline, mildly expanded",
+      "Location": "Posterior portion of the superior temporal gyrus; position unchanged",
+      "Intensity Profile": "T2/FLAIR hyperintensity, T1 hypointensity, gray–white boundaries blurred, patchy enhancement possible"
+    },
+    "Middle Temporal Gyrus, anterior division": {
+      "Shape": "Cortical ribbon expanded or distorted, margins irregular",
+      "Location": "Anterior portion of the middle temporal gyrus; anatomical position maintained",
+      "Intensity Profile": "T2/FLAIR hyperintensity, T1 hypointensity, loss of gray–white differentiation, possible patchy enhancement"
+    },
+    "Middle Temporal Gyrus, posterior division": {
+      "Shape": "Expanded or irregular cortical outline, borders blurred",
+      "Location": "Posterior portion of the middle temporal gyrus; position unchanged",
+      "Intensity Profile": "T2/FLAIR hyperintensity, T1 hypointensity, gray–white interface disrupted, heterogeneous enhancement may be present"
+    },
+    "Middle Temporal Gyrus, temporooccipital part": {
+      "Shape": "Distorted cortical ribbon with irregular margins",
+      "Location": "Posterior-temporal region approaching occipital lobe; anatomical position unchanged",
+      "Intensity Profile": "T2/FLAIR hyperintensity, T1 hypointensity, loss of normal gray–white differentiation, patchy enhancement possible"
+    },
+    "Inferior Temporal Gyrus, anterior division": {
+      "Shape": "Cortical ribbon expanded, margins irregular",
+      "Location": "Anterior portion of the inferior temporal gyrus; position unchanged",
+      "Intensity Profile": "T2/FLAIR hyperintensity, T1 hypointensity, gray–white differentiation lost, possible heterogeneous enhancement"
+    },
+    "Inferior Temporal Gyrus, posterior division": {
+      "Shape": "Cortical outline distorted or mildly expanded",
+      "Location": "Posterior portion of the inferior temporal gyrus; anatomical location maintained",
+      "Intensity Profile": "T2/FLAIR hyperintensity, T1 hypointensity, blurring of gray–white boundaries, patchy enhancement may be present"
+    },
+    "Inferior Temporal Gyrus, temporooccipital part": {
+      "Shape": "Irregular, slightly expanded cortical ribbon",
+      "Location": "Posterior-inferior temporal region near occipital lobe; position unchanged",
+      "Intensity Profile": "T2/FLAIR hyperintensity, T1 hypointensity, loss of gray–white interface, heterogeneous enhancement possible"
+    },
+    "Postcentral Gyrus": {
+      "Shape": "Expanded or irregular cortical ribbon, margins distorted",
+      "Location": "Immediately posterior to the central sulcus; anatomical position preserved",
+      "Intensity Profile": "T2/FLAIR hyperintensity, T1 hypointensity, loss of gray–white differentiation, patchy enhancement may be present"
+    },
+    "Superior Parietal Lobule": {
+      "Shape": "Cortical ribbon distorted and expanded, margins irregular",
+      "Location": "Superior parietal lobule, dorsal parietal cortex; anatomical position maintained",
+      "Intensity Profile": "T2/FLAIR hyperintensity, T1 hypointensity, gray–white interface disrupted, possible heterogeneous enhancement"
+    },
+    "Supramarginal Gyrus, anterior division": {
+      "Shape": "Cortical ribbon distorted or expanded",
+      "Location": "Anterior portion of supramarginal gyrus; position unchanged",
+      "Intensity Profile": "T2/FLAIR hyperintensity, T1 hypointensity, loss of gray–white differentiation, patchy enhancement possible"
+    },
+    "Supramarginal Gyrus, posterior division": {
+      "Shape": "Expanded or irregular cortical outline",
+      "Location": "Posterior portion of supramarginal gyrus; anatomical position maintained",
+      "Intensity Profile": "T2/FLAIR hyperintensity, T1 hypointensity, gray–white boundaries blurred, possible heterogeneous enhancement"
+    },
+    "Angular Gyrus": {
+      "Shape": "Cortical ribbon distorted, slightly expanded, margins irregular",
+      "Location": "Posterior inferior parietal lobule at the junction of temporal, parietal, and occipital lobes; anatomical position unchanged",
+      "Intensity Profile": "T2/FLAIR hyperintensity, T1 hypointensity, loss of gray–white differentiation, patchy enhancement possible"
+    },
+    "Lateral Occipital Cortex, superior division": {
+      "Shape": "Expanded or irregular cortical outline, margins distorted",
+      "Location": "Superior portion of the lateral occipital cortex; position unchanged",
+      "Intensity Profile": "T2/FLAIR hyperintensity, T1 hypointensity, gray–white differentiation lost, possible patchy enhancement"
+    },
+    "Lateral Occipital Cortex, inferior division": {
+      "Shape": "Cortical ribbon expanded, irregular margins",
+      "Location": "Inferior portion of the lateral occipital cortex; anatomical position preserved",
+      "Intensity Profile": "T2/FLAIR hyperintensity, T1 hypointensity, blurring of gray–white boundaries, heterogeneous enhancement may be present"
+    },
+    "Intracalcarine Cortex": {
+      "Shape": "Cortical ribbon distorted or mildly expanded",
+      "Location": "Within the calcarine sulcus of the occipital lobe; anatomical position unchanged",
+      "Intensity Profile": "T2/FLAIR hyperintensity, T1 hypointensity, loss of gray–white differentiation, patchy enhancement possible"
+    },
+    "Frontal Medial Cortex": {
+      "Shape": "Expanded or irregular cortical ribbon, margins distorted",
+      "Location": "Medial surface of the frontal lobe; anatomical position maintained",
+      "Intensity Profile": "T2/FLAIR hyperintensity, T1 hypointensity, gray–white interface disrupted, possible heterogeneous enhancement"
+    },
+    "Juxtapositional Lobule Cortex (formerly Supplementary Motor Cortex)": {
+      "Shape": "Cortical ribbon expanded or distorted, margins irregular",
+      "Location": "Medial surface anterior to the precentral gyrus; anatomical position preserved",
+      "Intensity Profile": "T2/FLAIR hyperintensity, T1 hypointensity, loss of gray–white differentiation, patchy enhancement possible"
+    },
+    "Subcallosal Cortex": {
+      "Shape": "Cortical ribbon distorted or expanded",
+      "Location": "Ventral to the genu of the corpus callosum; anatomical position maintained",
+      "Intensity Profile": "T2/FLAIR hyperintensity, T1 hypointensity, gray–white boundaries blurred, possible patchy enhancement"
+    },
+    "Paracingulate Gyrus": {
+      "Shape": "Expanded cortical ribbon with irregular margins",
+      "Location": "Medial frontal lobe, adjacent to the cingulate gyrus; anatomical position unchanged",
+      "Intensity Profile": "T2/FLAIR hyperintensity, T1 hypointensity, gray–white differentiation lost, heterogeneous enhancement possible"
+    },
+    "Cingulate Gyrus, anterior division": {
+      "Shape": "Cortical ribbon distorted and expanded, margins irregular",
+      "Location": "Anterior portion of cingulate gyrus along the medial frontal lobe; position unchanged",
+      "Intensity Profile": "T2/FLAIR hyperintensity, T1 hypointensity, gray–white boundaries blurred, patchy enhancement possible"
+    },
+    "Cingulate Gyrus, posterior division": {
+      "Shape": "Expanded cortical ribbon with irregular margins",
+      "Location": "Posterior portion of cingulate gyrus along the medial parietal lobe; anatomical position maintained",
+      "Intensity Profile": "T2/FLAIR hyperintensity, T1 hypointensity, loss of gray–white differentiation, possible heterogeneous enhancement"
+    },
+    "Precuneous Cortex": {
+      "Shape": "Cortical ribbon expanded or distorted, margins irregular",
+      "Location": "Medial parietal lobe between the cingulate gyrus and parieto-occipital sulcus; anatomical position unchanged",
+      "Intensity Profile": "T2/FLAIR hyperintensity, T1 hypointensity, loss of gray–white differentiation, patchy enhancement possible"
+    },
+    "Cuneal Cortex": {
+      "Shape": "Cortical ribbon distorted or expanded, margins irregular",
+      "Location": "Medial occipital lobe, adjacent to parieto-occipital sulcus; position unchanged",
+      "Intensity Profile": "T2/FLAIR hyperintensity, T1 hypointensity, gray–white interface disrupted, possible heterogeneous enhancement"
+    },
+    "Frontal Orbital Cortex": {
+      "Shape": "Expanded or irregular cortical outline, margins distorted",
+      "Location": "Orbital surface of the frontal lobe; anatomical position maintained",
+      "Intensity Profile": "T2/FLAIR hyperintensity, T1 hypointensity, loss of gray–white differentiation, patchy enhancement possible"
+    },
+    "Parahippocampal Gyrus, anterior division": {
+      "Shape": "Cortical ribbon expanded or distorted, margins irregular",
+      "Location": "Anterior portion of parahippocampal gyrus along medial temporal lobe; anatomical position preserved",
+      "Intensity Profile": "T2/FLAIR hyperintensity, T1 hypointensity, gray–white differentiation lost, heterogeneous enhancement may be present"
+    },
+    "Parahippocampal Gyrus, posterior division": {
+      "Shape": "Distorted or mildly expanded cortical ribbon",
+      "Location": "Posterior portion of parahippocampal gyrus; position unchanged",
+      "Intensity Profile": "T2/FLAIR hyperintensity, T1 hypointensity, loss of gray–white interface, patchy enhancement possible"
+    },
+    "Lingual Gyrus": {
+      "Shape": "Cortical ribbon distorted or expanded, margins irregular",
+      "Location": "Inferior medial occipital lobe, anterior to calcarine sulcus; anatomical position unchanged",
+      "Intensity Profile": "T2/FLAIR hyperintensity, T1 hypointensity, gray–white boundaries blurred, possible patchy enhancement"
+    },
+    "Temporal Fusiform Cortex, anterior division": {
+      "Shape": "Expanded or irregular cortical outline, margins distorted",
+      "Location": "Anterior portion of the fusiform gyrus along the ventral temporal lobe; anatomical position maintained",
+      "Intensity Profile": "T2/FLAIR hyperintensity, T1 hypointensity, loss of gray–white differentiation, patchy enhancement possible"
+    },
+    "Temporal Fusiform Cortex, posterior division": {
+      "Shape": "Cortical ribbon distorted, slightly expanded",
+      "Location": "Posterior portion of fusiform gyrus along ventral temporal lobe; position unchanged",
+      "Intensity Profile": "T2/FLAIR hyperintensity, T1 hypointensity, gray–white interface disrupted, heterogeneous enhancement may be present"
+    },
+    "Temporal Occipital Fusiform Cortex": {
+      "Shape": "Distorted cortical ribbon with irregular margins",
+      "Location": "Fusiform region at the junction of temporal and occipital lobes; anatomical position preserved",
+      "Intensity Profile": "T2/FLAIR hyperintensity, T1 hypointensity, loss of gray–white differentiation, patchy enhancement possible"
+    },
+    "Occipital Fusiform Gyrus": {
+      "Shape": "Cortical ribbon expanded or irregular, margins distorted",
+      "Location": "Ventral occipital lobe; anatomical position unchanged",
+      "Intensity Profile": "T2/FLAIR hyperintensity, T1 hypointensity, gray–white boundaries blurred, possible heterogeneous enhancement"
+    },
+    "Frontal Operculum Cortex": {
+      "Shape": "Cortical ribbon distorted or expanded, margins irregular",
+      "Location": "Inferior frontal lobe overlying the insula; anatomical position preserved",
+      "Intensity Profile": "T2/FLAIR hyperintensity, T1 hypointensity, gray–white boundaries blurred, patchy enhancement possible"
+    },
+    "Central Opercular Cortex": {
+      "Shape": "Cortical ribbon expanded or irregular, margins distorted",
+      "Location": "Central operculum overlying pre- and postcentral gyri; position unchanged",
+      "Intensity Profile": "T2/FLAIR hyperintensity, T1 hypointensity, loss of gray–white differentiation, possible heterogeneous enhancement"
+    },
+    "Parietal Operculum Cortex": {
+      "Shape": "Expanded cortical outline, margins irregular",
+      "Location": "Parietal operculum overlying the insula; anatomical position maintained",
+      "Intensity Profile": "T2/FLAIR hyperintensity, T1 hypointensity, gray–white interface disrupted, patchy enhancement possible"
+    },
+    "Planum Polare": {
+      "Shape": "Cortical ribbon distorted or slightly expanded",
+      "Location": "Anterior superior temporal plane; position unchanged",
+      "Intensity Profile": "T2/FLAIR hyperintensity, T1 hypointensity, gray–white boundaries blurred, patchy enhancement possible"
+    },
+    "Heschl's Gyrus (includes H1 and H2)": {
+      "Shape": "Cortical ribbon distorted or expanded, margins irregular",
+      "Location": "Superior temporal plane within primary auditory cortex; anatomical position maintained",
+      "Intensity Profile": "T2/FLAIR hyperintensity, T1 hypointensity, loss of gray–white differentiation, patchy enhancement possible"
+    },
+    "Planum Temporale": {
+      "Shape": "Cortical ribbon distorted or expanded, margins irregular",
+      "Location": "Posterior superior temporal plane; position unchanged",
+      "Intensity Profile": "T2/FLAIR hyperintensity, T1 hypointensity, gray–white boundaries blurred, heterogeneous enhancement possible"
+    },
+    "Supracalcarine Cortex": {
+      "Shape": "Cortical ribbon distorted or expanded, margins irregular",
+      "Location": "Superior to calcarine sulcus in occipital lobe; anatomical position preserved",
+      "Intensity Profile": "T2/FLAIR hyperintensity, T1 hypointensity, gray–white interface disrupted, patchy enhancement possible"
+    },
+    "Occipital Pole": {
+      "Shape": "Rounded cortical region expanded or irregular",
+      "Location": "Posterior tip of occipital lobe; anatomical position unchanged",
+      "Intensity Profile": "T2/FLAIR hyperintensity, T1 hypointensity, gray–white differentiation lost, patchy enhancement possible"
+    },
+    "Left Cerebral White Matter": {
+      "Shape": "Diffuse expansion or focal irregularity depending on tumor spread",
+      "Location": "Subcortical white matter of left hemisphere; anatomical position preserved",
+      "Intensity Profile": "T2/FLAIR hyperintensity, T1 hypointensity, possible involvement of adjacent cortex, heterogeneous signal may indicate infiltration"
+    },
+    "Left Cerebral Cortex": {
+      "Shape": "Distorted cortical ribbon with irregular margins",
+      "Location": "Entire left hemisphere cortex affected variably; anatomical location preserved",
+      "Intensity Profile": "T2/FLAIR hyperintensity, T1 hypointensity, gray–white boundaries disrupted, patchy or heterogeneous enhancement possible"
+    },
+    "Left Lateral Ventricle": {
+      "Shape": "Distorted ventricular contour due to adjacent mass effect",
+      "Location": "Left lateral ventricle; anatomical position unchanged",
+      "Intensity Profile": "CSF signal preserved on T1/T2, possible displacement or compression by adjacent tumor"
+    },
+    "Left Thalamus": {
+      "Shape": "Expanded or irregular outline, margins blurred",
+      "Location": "Left thalamus; position anatomically preserved",
+      "Intensity Profile": "T2/FLAIR hyperintensity, T1 hypointensity, possible patchy enhancement, gray–white matter interface disrupted"
+    },
+    "Left Caudate": {
+      "Shape": "Irregular, slightly expanded contour",
+      "Location": "Head and body of left caudate nucleus; anatomical position unchanged",
+      "Intensity Profile": "T2/FLAIR hyperintensity, T1 hypointensity, partial blurring of gray–white interface, heterogeneous enhancement possible"
+    },
+    "Left Putamen": {
+      "Shape": "Expanded or irregular margins",
+      "Location": "Left putamen; position preserved",
+      "Intensity Profile": "T2/FLAIR hyperintensity, T1 hypointensity, gray–white boundaries blurred, patchy enhancement possible"
+    },
+    "Left Pallidum": {
+      "Shape": "Slightly expanded or irregular outline",
+      "Location": "Left globus pallidus; anatomical position unchanged",
+      "Intensity Profile": "T2/FLAIR hyperintensity, T1 hypointensity, possible heterogeneous enhancement, gray–white interface disrupted"
+    },
+    "Brain-Stem": {
+      "Shape": "Expanded or irregular outline, margins distorted",
+      "Location": "Midbrain, pons, and medulla; anatomical position preserved",
+      "Intensity Profile": "T2/FLAIR hyperintensity, T1 hypointensity, gray–white differentiation disrupted, patchy enhancement possible"
+    },
+    "Left Hippocampus": {
+      "Shape": "Cortical ribbon of hippocampus expanded or distorted",
+      "Location": "Medial temporal lobe, left hippocampal formation; position unchanged",
+      "Intensity Profile": "T2/FLAIR hyperintensity, T1 hypointensity, gray–white differentiation lost, patchy enhancement possible"
+    },
+    "Left Amygdala": {
+      "Shape": "Slightly expanded, irregular margins",
+      "Location": "Anterior-medial temporal lobe, left amygdala; anatomical position maintained",
+      "Intensity Profile": "T2/FLAIR hyperintensity, T1 hypointensity, gray–white interface blurred, heterogeneous enhancement possible"
+    },
+    "Left Accumbens": {
+      "Shape": "Expanded or irregular contour",
+      "Location": "Ventral striatum, left nucleus accumbens; position unchanged",
+      "Intensity Profile": "T2/FLAIR hyperintensity, T1 hypointensity, gray–white differentiation disrupted, patchy enhancement possible"
+    },
+    "Right Cerebral White Matter": {
+      "Shape": "Diffuse expansion or irregularity depending on spread",
+      "Location": "Subcortical white matter of right hemisphere; anatomical position preserved",
+      "Intensity Profile": "T2/FLAIR hyperintensity, T1 hypointensity, possible involvement of adjacent cortex, heterogeneous signal may indicate infiltration"
+    },
+    "Right Cerebral Cortex": {
+      "Shape": "Cortical ribbon distorted with irregular margins",
+      "Location": "Entire right hemisphere cortex; anatomical position preserved",
+      "Intensity Profile": "T2/FLAIR hyperintensity, T1 hypointensity, loss of gray–white differentiation, patchy or heterogeneous enhancement possible"
+    },
+    "Right Lateral Ventricle": {
+      "Shape": "Distorted ventricular contour due to adjacent mass effect",
+      "Location": "Right lateral ventricle; anatomical position unchanged",
+      "Intensity Profile": "CSF signal preserved on T1/T2, displaced or compressed by adjacent tumor"
+    },
+    "Right Thalamus": {
+      "Shape": "Expanded or irregular outline, margins blurred",
+      "Location": "Right thalamus; anatomical position preserved",
+      "Intensity Profile": "T2/FLAIR hyperintensity, T1 hypointensity, gray–white interface disrupted, possible patchy enhancement"
+    },
+    "Right Caudate": {
+      "Shape": "Irregular or slightly expanded contour",
+      "Location": "Head and body of right caudate nucleus; anatomical position maintained",
+      "Intensity Profile": "T2/FLAIR hyperintensity, T1 hypointensity, gray–white boundaries blurred, heterogeneous enhancement possible"
+    },
+    "Right Putamen": {
+      "Shape": "Expanded or irregular margins",
+      "Location": "Right putamen; anatomical position preserved",
+      "Intensity Profile": "T2/FLAIR hyperintensity, T1 hypointensity, gray–white interface disrupted, patchy enhancement possible"
+    },
+    "Right Pallidum": {
+      "Shape": "Slightly expanded or irregular outline",
+      "Location": "Right globus pallidus; anatomical position unchanged",
+      "Intensity Profile": "T2/FLAIR hyperintensity, T1 hypointensity, gray–white boundaries blurred, possible heterogeneous enhancement"
+    },
+    "Right Hippocampus": {
+      "Shape": "Cortical ribbon distorted or expanded",
+      "Location": "Medial temporal lobe, right hippocampal formation; position unchanged",
+      "Intensity Profile": "T2/FLAIR hyperintensity, T1 hypointensity, gray–white differentiation lost, patchy enhancement possible"
+    },
+    "Right Amygdala": {
+      "Shape": "Slightly expanded, irregular margins",
+      "Location": "Anterior-medial temporal lobe, right amygdala; anatomical position maintained",
+      "Intensity Profile": "T2/FLAIR hyperintensity, T1 hypointensity, gray–white boundaries blurred, heterogeneous enhancement possible"
+    },
+    "Right Accumbens": {
+      "Shape": "Expanded or irregular contour",
+      "Location": "Ventral striatum, right nucleus accumbens; position unchanged",
+      "Intensity Profile": "T2/FLAIR hyperintensity, T1 hypointensity, gray–white interface disrupted, patchy enhancement possible"
+    }
+  
+  }
+  

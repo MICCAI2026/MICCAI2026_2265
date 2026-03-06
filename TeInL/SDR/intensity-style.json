@@ -1,0 +1,64 @@
+{
+    "T1-weighted MRI (T1w)": {
+      "Healthy Tissue": {
+        "Gray Matter": "Intermediate intensity, slightly darker than white matter",
+        "White Matter": "Bright intensity, clearly delineated from gray matter",
+        "CSF": "Hypointense (dark)"
+      },
+      "Glioma": {
+        "Enhancing Core": "Iso- to hypointense without contrast, may appear brighter if hemorrhage present",
+        "Necrosis": "Very hypointense, central regions often dark",
+        "Edema": "Mildly hypointense"
+        
+      }
+    },
+    "T1-weighted MRI with contrast enhancement (T1ce)": {
+      "Healthy Tissue": {
+        "Gray Matter": "Intermediate intensity",
+        "White Matter": "Bright, minimal enhancement",
+        "CSF": "Hypointense"
+      },
+      "Glioma": {
+        "Enhancing Core": "Hyperintense due to contrast uptake, often heterogeneous",
+        "Necrosis": "Non-enhancing hypointense core",
+        "Edema": "Hypointense, surrounding tumor, does not enhance"
+      }
+    },
+    "T2-weighted MRI (T2w)": {
+      "Healthy Tissue": {
+        "Gray Matter": "Intermediate to bright intensity",
+        "White Matter": "Slightly darker than gray matter",
+        "CSF": "Very bright"
+      },
+      "Glioma": {
+        "Enhancing Core": "Hyperintense relative to white matter if partially necrotic",
+        "Necrosis": "Very hyperintense, may appear cystic",
+        "Edema": "Hyperintense, often extends beyond mass margins"
+      }
+    },
+    "FLAIR MRI": {
+      "Healthy Tissue": {
+        "Gray Matter": "Intermediate intensity",
+        "White Matter": "Hypointense relative to gray matter",
+        "CSF": "Suppressed (dark)"
+      },
+      "Glioma": {
+        "Enhancing Core": "Hyperintense if associated with edema, otherwise less conspicuous",
+        "Necrosis": "Hypointense or isointense relative to surrounding tumor tissue",
+        "Edema": "Hyperintense, peritumoral region clearly highlighted"
+      }
+    },
+    "Proton Density MRI (PD)": {
+      "Healthy Tissue": {
+        "Gray Matter": "Intermediate intensity",
+        "White Matter": "Slightly hypointense compared to gray matter",
+        "CSF": "Bright, less than T2w"
+      },
+      "Glioma": {
+        "Enhancing Core": "Hyperintense relative to white matter if partially cystic or edematous",
+        "Necrosis": "Hypo- to isointense relative to tumor bulk",
+        "Edema": "Mildly hyperintense, surrounding tumor"
+      }
+    }
+  }
+  

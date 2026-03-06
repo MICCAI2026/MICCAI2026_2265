@@ -1,0 +1,348 @@
+{
+    "Frontal Pole": {
+      "Shape": "Slight compression or mild contour flattening, overall shape largely preserved",
+      "Location": "Anterior tip of the frontal lobe; anatomical position unchanged",
+      "Intensity Profile": "T2/FLAIR hyperintensity consistent with edema or mass effect, gray-white differentiation partially blurred but no cortical replacement"
+    },
+    "Insular Cortex": {
+      "Shape": "Normal triangular contour largely preserved, slight flattening possible",
+      "Location": "Deep within the lateral sulcus; anatomical position unchanged",
+      "Intensity Profile": "T2/FLAIR hyperintensity due to edema, mild blurring of gray-white interface, no mass-like enhancement"
+    },
+    "Superior Frontal Gyrus": {
+      "Shape": "Slight compression or contour distortion, cortical shape mostly preserved",
+      "Location": "Dorsomedial frontal lobe, superior to the superior frontal sulcus; position unchanged",
+      "Intensity Profile": "T2/FLAIR hyperintensity due to edema, partial blurring of gray-white boundaries, no direct cortical replacement"
+    },
+    "Middle Frontal Gyrus": {
+      "Shape": "Mild contour flattening, overall cortical shape preserved",
+      "Location": "Lateral frontal lobe between superior and inferior frontal sulci; position unchanged",
+      "Intensity Profile": "T2/FLAIR hyperintensity reflecting edema, gray-white boundaries partially blurred, no direct tumor infiltration"
+    },
+    "Inferior Frontal Gyrus, pars triangularis": {
+      "Shape": "Slight contour compression, triangular outline largely preserved",
+      "Location": "Inferior frontal gyrus, anterior to pars opercularis; anatomical location unchanged",
+      "Intensity Profile": "T2/FLAIR hyperintensity due to surrounding edema, gray-white differentiation partially blurred, no cortical replacement"
+    },
+    "Inferior Frontal Gyrus, pars opercularis": {
+      "Shape": "Mild flattening, overall shape preserved",
+      "Location": "Inferior frontal gyrus, posterior to pars triangularis; position unchanged",
+      "Intensity Profile": "T2/FLAIR hyperintensity from edema, gray-white boundaries slightly blurred, no direct infiltration"
+    },
+    "Precentral Gyrus": {
+      "Shape": "Slight cortical compression, shape largely preserved",
+      "Location": "Immediately anterior to the central sulcus; position unchanged",
+      "Intensity Profile": "T2/FLAIR hyperintensity from edema, mild blurring of gray-white interface, no cortical replacement"
+    },
+    "Temporal Pole": {
+      "Shape": "Slight expansion or flattening, overall rounded contour preserved",
+      "Location": "Anterior tip of the temporal lobe; anatomical position unchanged",
+      "Intensity Profile": "T2/FLAIR hyperintensity reflecting edema, gray-white differentiation partially blurred, no mass-like enhancement"
+    },
+    "Superior Temporal Gyrus, anterior division": {
+      "Shape": "Mild contour flattening, cortical outline largely preserved",
+      "Location": "Anterior portion of the superior temporal gyrus; anatomical position maintained",
+      "Intensity Profile": "T2/FLAIR hyperintensity due to edema, gray-white boundaries partially blurred, no direct infiltration"
+    },
+    "Superior Temporal Gyrus, posterior division": {
+      "Shape": "Slight flattening of cortical contour, shape mostly preserved",
+      "Location": "Posterior portion of the superior temporal gyrus; position unchanged",
+      "Intensity Profile": "T2/FLAIR hyperintensity reflecting edema, gray-white boundaries mildly blurred, no cortical replacement"
+    },
+    "Middle Temporal Gyrus, anterior division": {
+      "Shape": "Mild contour flattening, overall cortical shape preserved",
+      "Location": "Anterior portion of the middle temporal gyrus; anatomical position unchanged",
+      "Intensity Profile": "T2/FLAIR hyperintensity due to edema, partial blurring of gray-white interface, no cortical replacement"
+    },
+    "Middle Temporal Gyrus, posterior division": {
+      "Shape": "Slightly compressed or flattened cortical ribbon, shape largely preserved",
+      "Location": "Posterior portion of the middle temporal gyrus; position unchanged",
+      "Intensity Profile": "T2/FLAIR hyperintensity reflecting edema, gray-white boundaries mildly blurred, no direct tumor infiltration"
+    },
+    "Middle Temporal Gyrus, temporooccipital part": {
+      "Shape": "Mild cortical flattening, overall outline maintained",
+      "Location": "Posterior-temporal region near occipital lobe; anatomical position preserved",
+      "Intensity Profile": "T2/FLAIR hyperintensity due to edema, gray-white differentiation partially blurred, no cortical replacement"
+    },
+    "Inferior Temporal Gyrus, anterior division": {
+      "Shape": "Slightly compressed cortical ribbon, shape largely maintained",
+      "Location": "Anterior portion of the inferior temporal gyrus; position unchanged",
+      "Intensity Profile": "T2/FLAIR hyperintensity from edema, mild blurring of gray-white boundaries, no direct tumor infiltration"
+    },
+    "Inferior Temporal Gyrus, posterior division": {
+      "Shape": "Mild flattening of cortical outline, overall shape preserved",
+      "Location": "Posterior portion of the inferior temporal gyrus; anatomical location maintained",
+      "Intensity Profile": "T2/FLAIR hyperintensity due to edema, gray-white boundaries partially blurred, no mass-like enhancement"
+    },
+    "Inferior Temporal Gyrus, temporooccipital part": {
+      "Shape": "Slight flattening of cortical ribbon, shape largely preserved",
+      "Location": "Posterior-inferior temporal region near occipital lobe; position unchanged",
+      "Intensity Profile": "T2/FLAIR hyperintensity from edema, gray-white interface mildly blurred, no cortical replacement"
+    },
+    "Postcentral Gyrus": {
+      "Shape": "Slight cortical compression, overall shape preserved",
+      "Location": "Immediately posterior to the central sulcus; position unchanged",
+      "Intensity Profile": "T2/FLAIR hyperintensity due to edema, gray-white boundaries mildly blurred, no direct infiltration"
+    },
+    "Superior Parietal Lobule": {
+      "Shape": "Mild flattening or contour compression, shape largely preserved",
+      "Location": "Superior parietal lobule, dorsal parietal cortex; anatomical position unchanged",
+      "Intensity Profile": "T2/FLAIR hyperintensity reflecting edema, gray-white boundaries partially blurred, no cortical replacement"
+    },
+    "Supramarginal Gyrus, anterior division": {
+      "Shape": "Slight compression, cortical outline largely maintained",
+      "Location": "Anterior portion of supramarginal gyrus; position unchanged",
+      "Intensity Profile": "T2/FLAIR hyperintensity due to edema, gray-white boundaries mildly blurred, no direct tumor infiltration"
+    },
+    "Supramarginal Gyrus, posterior division": {
+      "Shape": "Mild flattening of cortical ribbon, overall shape preserved",
+      "Location": "Posterior portion of supramarginal gyrus; anatomical position unchanged",
+      "Intensity Profile": "T2/FLAIR hyperintensity reflecting edema, gray-white boundaries partially blurred, no cortical replacement"
+    },
+    "Angular Gyrus": {
+      "Shape": "Slight compression, cortical shape largely preserved",
+      "Location": "Posterior inferior parietal lobule; anatomical position unchanged",
+      "Intensity Profile": "T2/FLAIR hyperintensity due to edema, gray-white boundaries partially blurred, no cortical replacement"
+    },
+    "Lateral Occipital Cortex, superior division": {
+      "Shape": "Mild flattening or compression, overall shape preserved",
+      "Location": "Superior portion of the lateral occipital cortex; position unchanged",
+      "Intensity Profile": "T2/FLAIR hyperintensity reflecting edema, gray-white differentiation partially blurred, no direct infiltration"
+    },
+    "Lateral Occipital Cortex, inferior division": {
+      "Shape": "Slight contour flattening, cortical shape maintained",
+      "Location": "Inferior portion of the lateral occipital cortex; anatomical position unchanged",
+      "Intensity Profile": "T2/FLAIR hyperintensity due to edema, gray-white boundaries partially blurred, no cortical replacement"
+    },
+    "Intracalcarine Cortex": {
+      "Shape": "Mild cortical flattening, shape largely preserved",
+      "Location": "Within the calcarine sulcus of the occipital lobe; anatomical position unchanged",
+      "Intensity Profile": "T2/FLAIR hyperintensity from edema, gray-white differentiation partially blurred, no mass effect"
+    },
+    "Frontal Medial Cortex": {
+      "Shape": "Slight contour flattening, overall cortical shape maintained",
+      "Location": "Medial surface of the frontal lobe; anatomical position unchanged",
+      "Intensity Profile": "T2/FLAIR hyperintensity due to edema, gray-white boundaries partially blurred, no cortical replacement"
+    },
+    "Juxtapositional Lobule Cortex (formerly Supplementary Motor Cortex)": {
+      "Shape": "Mild flattening or compression, cortical shape preserved",
+      "Location": "Medial surface anterior to the precentral gyrus; position unchanged",
+      "Intensity Profile": "T2/FLAIR hyperintensity from edema, gray-white boundaries partially blurred, no direct infiltration"
+    },
+    "Subcallosal Cortex": {
+      "Shape": "Slight cortical compression, shape largely preserved",
+      "Location": "Ventral to the genu of the corpus callosum; anatomical position unchanged",
+      "Intensity Profile": "T2/FLAIR hyperintensity reflecting edema, gray-white differentiation partially blurred, no cortical replacement"
+    },
+    "Paracingulate Gyrus": {
+      "Shape": "Mild flattening of cortical ribbon, overall shape maintained",
+      "Location": "Medial frontal lobe, adjacent to cingulate gyrus; anatomical position unchanged",
+      "Intensity Profile": "T2/FLAIR hyperintensity due to edema, gray-white boundaries partially blurred, no direct cortical infiltration"
+    },
+    "Cingulate Gyrus, anterior division": {
+      "Shape": "Slight cortical flattening, shape largely preserved",
+      "Location": "Anterior portion of cingulate gyrus; position unchanged",
+      "Intensity Profile": "T2/FLAIR hyperintensity from edema, gray-white boundaries partially blurred, no cortical replacement"
+    },
+    "Cingulate Gyrus, posterior division": {
+      "Shape": "Mild contour compression, cortical outline maintained",
+      "Location": "Posterior portion of cingulate gyrus; anatomical position unchanged",
+      "Intensity Profile": "T2/FLAIR hyperintensity reflecting edema, gray-white boundaries partially blurred, no mass-like enhancement"
+    },
+    "Precuneous Cortex": {
+      "Shape": "Slight flattening, cortical ribbon largely preserved",
+      "Location": "Medial parietal lobe between the cingulate gyrus and parieto-occipital sulcus; anatomical position unchanged",
+      "Intensity Profile": "T2/FLAIR hyperintensity due to edema, gray-white boundaries partially blurred, no cortical replacement"
+    },
+    "Cuneal Cortex": {
+      "Shape": "Mild cortical flattening, shape preserved",
+      "Location": "Medial occipital lobe, adjacent to parieto-occipital sulcus; position unchanged",
+      "Intensity Profile": "T2/FLAIR hyperintensity reflecting edema, gray-white interface partially blurred, no direct infiltration"
+    },
+    "Frontal Orbital Cortex": {
+      "Shape": "Slight contour flattening, overall shape maintained",
+      "Location": "Orbital surface of the frontal lobe; anatomical position unchanged",
+      "Intensity Profile": "T2/FLAIR hyperintensity due to edema, gray-white differentiation partially blurred, no cortical replacement"
+    },
+    "Parahippocampal Gyrus, anterior division": {
+      "Shape": "Mild cortical flattening, shape largely preserved",
+      "Location": "Anterior portion of parahippocampal gyrus; anatomical position unchanged",
+      "Intensity Profile": "T2/FLAIR hyperintensity from edema, gray-white boundaries partially blurred, no direct cortical replacement"
+    },
+    "Parahippocampal Gyrus, posterior division": {
+      "Shape": "Slight compression, cortical outline maintained",
+      "Location": "Posterior portion of parahippocampal gyrus; position unchanged",
+      "Intensity Profile": "T2/FLAIR hyperintensity due to edema, gray-white boundaries mildly blurred, no mass effect"
+    },
+    "Lingual Gyrus": {
+      "Shape": "Mild flattening of cortical ribbon, shape preserved",
+      "Location": "Inferior medial occipital lobe; anatomical position unchanged",
+      "Intensity Profile": "T2/FLAIR hyperintensity reflecting edema, gray-white boundaries partially blurred, no cortical replacement"
+    },
+    "Temporal Fusiform Cortex, anterior division": {
+      "Shape": "Slight cortical flattening, overall outline preserved",
+      "Location": "Anterior fusiform gyrus along ventral temporal lobe; position unchanged",
+      "Intensity Profile": "T2/FLAIR hyperintensity due to edema, gray-white boundaries partially blurred, no direct infiltration"
+    },
+    "Temporal Fusiform Cortex, posterior division": {
+      "Shape": "Mild flattening, cortical ribbon shape preserved",
+      "Location": "Posterior fusiform gyrus along ventral temporal lobe; anatomical position unchanged",
+      "Intensity Profile": "T2/FLAIR hyperintensity reflecting edema, gray-white boundaries partially blurred, no cortical replacement"
+    },
+    "Temporal Occipital Fusiform Cortex": {
+      "Shape": "Slight cortical flattening, shape maintained",
+      "Location": "Fusiform region at temporal-occipital junction; position unchanged",
+      "Intensity Profile": "T2/FLAIR hyperintensity due to edema, gray-white boundaries partially blurred, no mass-like enhancement"
+    },
+    "Occipital Fusiform Gyrus": {
+      "Shape": "Mild flattening of cortical ribbon, overall shape preserved",
+      "Location": "Ventral occipital lobe; anatomical position unchanged",
+      "Intensity Profile": "T2/FLAIR hyperintensity reflecting edema, gray-white boundaries partially blurred, no cortical replacement"
+    },
+    "Frontal Operculum Cortex": {
+      "Shape": "Slight flattening, cortical shape largely preserved",
+      "Location": "Inferior frontal lobe overlying the insula; anatomical position unchanged",
+      "Intensity Profile": "T2/FLAIR hyperintensity from edema, gray-white boundaries partially blurred, no direct cortical replacement"
+    },
+    "Central Opercular Cortex": {
+      "Shape": "Mild contour flattening, cortical outline preserved",
+      "Location": "Central operculum overlying pre- and postcentral gyri; position unchanged",
+      "Intensity Profile": "T2/FLAIR hyperintensity reflecting edema, gray-white interface partially blurred, no direct infiltration"
+    },
+    "Parietal Operculum Cortex": {
+      "Shape": "Slight flattening or compression, shape maintained",
+      "Location": "Parietal operculum overlying the insula; anatomical position unchanged",
+      "Intensity Profile": "T2/FLAIR hyperintensity from edema, gray-white boundaries partially blurred, no cortical replacement"
+    },
+    "Planum Polare": {
+      "Shape": "Mild flattening, overall cortical outline preserved",
+      "Location": "Anterior superior temporal plane; position unchanged",
+      "Intensity Profile": "T2/FLAIR hyperintensity due to edema, gray-white interface partially blurred, no mass effect"
+    },
+    "Heschl's Gyrus (includes H1 and H2)": {
+      "Shape": "Slight cortical flattening, shape largely preserved",
+      "Location": "Superior temporal plane within primary auditory cortex; anatomical position unchanged",
+      "Intensity Profile": "T2/FLAIR hyperintensity from edema, gray-white boundaries partially blurred, no direct tumor infiltration"
+    },
+    "Planum Temporale": {
+      "Shape": "Mild flattening or compression, cortical shape maintained",
+      "Location": "Posterior superior temporal plane; anatomical position unchanged",
+      "Intensity Profile": "T2/FLAIR hyperintensity reflecting edema, gray-white interface partially blurred, no cortical replacement"
+    },
+    "Supracalcarine Cortex": {
+      "Shape": "Slight flattening of cortical ribbon, shape preserved",
+      "Location": "Superior to calcarine sulcus; anatomical position unchanged",
+      "Intensity Profile": "T2/FLAIR hyperintensity due to edema, gray-white boundaries partially blurred, no cortical replacement"
+    },
+    "Occipital Pole": {
+      "Shape": "Mild cortical flattening, overall rounded contour preserved",
+      "Location": "Posterior tip of occipital lobe; anatomical position unchanged",
+      "Intensity Profile": "T2/FLAIR hyperintensity from edema, gray-white boundaries partially blurred, no mass-like enhancement"
+    },
+    "Left Cerebral White Matter": {
+      "Shape": "Slight diffuse hyperintensity, subcortical shape preserved",
+      "Location": "Subcortical white matter of left hemisphere; anatomical position unchanged",
+      "Intensity Profile": "T2/FLAIR hyperintensity due to edema, gray-white boundaries largely maintained, no direct tumor replacement"
+    },
+    "Left Cerebral Cortex": {
+      "Shape": "Mild cortical flattening or compression, shape largely preserved",
+      "Location": "Entire left hemisphere cortex affected variably; anatomical location unchanged",
+      "Intensity Profile": "T2/FLAIR hyperintensity reflecting edema, gray-white boundaries partially blurred, no cortical replacement"
+    },
+    "Left Lateral Ventricle": {
+      "Shape": "Ventricular contour slightly compressed due to adjacent edema",
+      "Location": "Left lateral ventricle; anatomical position unchanged",
+      "Intensity Profile": "CSF signal preserved on T1/T2, mild displacement by surrounding edema, no direct tumor infiltration"
+    },
+    "Left Thalamus": {
+      "Shape": "Slightly expanded or mildly compressed outline",
+      "Location": "Left thalamus; position anatomically unchanged",
+      "Intensity Profile": "T2/FLAIR hyperintensity due to edema, gray-white boundaries partially blurred, no cortical replacement"
+    },
+    "Left Caudate": {
+      "Shape": "Mild contour flattening, shape largely preserved",
+      "Location": "Head and body of left caudate nucleus; anatomical position unchanged",
+      "Intensity Profile": "T2/FLAIR hyperintensity from edema, gray-white interface partially blurred, no direct tumor infiltration"
+    },
+    "Left Putamen": {
+      "Shape": "Slight flattening or mild expansion, overall shape preserved",
+      "Location": "Left putamen; position unchanged",
+      "Intensity Profile": "T2/FLAIR hyperintensity due to edema, gray-white boundaries partially blurred, no cortical replacement"
+    },
+    "Left Pallidum": {
+      "Shape": "Mild contour flattening, shape largely preserved",
+      "Location": "Left globus pallidus; anatomical position unchanged",
+      "Intensity Profile": "T2/FLAIR hyperintensity from edema, gray-white boundaries partially blurred, no direct tumor replacement"
+    },
+    "Brain-Stem": {
+      "Shape": "Slight flattening or compression, shape largely preserved",
+      "Location": "Midbrain, pons, and medulla; anatomical position unchanged",
+      "Intensity Profile": "T2/FLAIR hyperintensity reflecting edema, gray-white differentiation partially blurred, no direct infiltration"
+    },
+    "Left Hippocampus": {
+      "Shape": "Slight cortical flattening, hippocampal shape preserved",
+      "Location": "Medial temporal lobe, left hippocampal formation; anatomical position unchanged",
+      "Intensity Profile": "T2/FLAIR hyperintensity due to edema, gray-white boundaries partially blurred, no mass effect"
+    },
+    "Left Amygdala": {
+      "Shape": "Mild expansion or flattening, shape largely preserved",
+      "Location": "Anterior-medial temporal lobe, left amygdala; anatomical position unchanged",
+      "Intensity Profile": "T2/FLAIR hyperintensity reflecting edema, gray-white boundaries partially blurred, no direct cortical replacement"
+    },
+    "Left Accumbens": {
+      "Shape": "Slight flattening or mild expansion, contour preserved",
+      "Location": "Ventral striatum, left nucleus accumbens; anatomical position unchanged",
+      "Intensity Profile": "T2/FLAIR hyperintensity from edema, gray-white boundaries partially blurred, no direct tumor infiltration"
+    },
+    "Right Cerebral White Matter": {
+      "Shape": "Diffuse mild hyperintensity, shape largely preserved",
+      "Location": "Subcortical white matter of right hemisphere; anatomical position unchanged",
+      "Intensity Profile": "T2/FLAIR hyperintensity due to edema, gray-white boundaries largely maintained, no cortical replacement"
+    },
+    "Right Cerebral Cortex": {
+      "Shape": "Mild cortical flattening, shape largely preserved",
+      "Location": "Entire right hemisphere cortex; anatomical position unchanged",
+      "Intensity Profile": "T2/FLAIR hyperintensity due to edema, gray-white boundaries partially blurred, no cortical replacement"
+    },
+    "Right Lateral Ventricle": {
+      "Shape": "Ventricular contour slightly compressed by adjacent edema",
+      "Location": "Right lateral ventricle; anatomical position unchanged",
+      "Intensity Profile": "CSF signal preserved on T1/T2, mild displacement by surrounding edema, no direct tumor infiltration"
+    },
+    "Right Thalamus": {
+      "Shape": "Slightly expanded or mildly compressed outline",
+      "Location": "Right thalamus; position anatomically unchanged",
+      "Intensity Profile": "T2/FLAIR hyperintensity due to edema, gray-white boundaries partially blurred, no cortical replacement"
+    },
+    "Right Caudate": {
+      "Shape": "Mild contour flattening, shape largely preserved",
+      "Location": "Head and body of right caudate nucleus; anatomical position unchanged",
+      "Intensity Profile": "T2/FLAIR hyperintensity from edema, gray-white interface partially blurred, no direct tumor infiltration"
+    },
+    "Right Putamen": {
+      "Shape": "Slight flattening or mild expansion, overall shape preserved",
+      "Location": "Right putamen; position unchanged",
+      "Intensity Profile": "T2/FLAIR hyperintensity due to edema, gray-white boundaries partially blurred, no cortical replacement"
+    },
+    "Right Pallidum": {
+      "Shape": "Mild contour flattening, shape largely preserved",
+      "Location": "Right globus pallidus; anatomical position unchanged",
+      "Intensity Profile": "T2/FLAIR hyperintensity from edema, gray-white boundaries partially blurred, no direct tumor replacement"
+    },
+    "Right Hippocampus": {
+      "Shape": "Slight cortical flattening, hippocampal shape preserved",
+      "Location": "Medial temporal lobe, right hippocampal formation; anatomical position unchanged",
+      "Intensity Profile": "T2/FLAIR hyperintensity due to edema, gray-white boundaries partially blurred, no mass effect"
+    },
+    "Right Amygdala": {
+      "Shape": "Mild expansion or flattening, shape largely preserved",
+      "Location": "Anterior-medial temporal lobe, right amygdala; anatomical position unchanged",
+      "Intensity Profile": "T2/FLAIR hyperintensity reflecting edema, gray-white boundaries partially blurred, no direct cortical replacement"
+    },
+    "Right Accumbens": {
+      "Shape": "Slight flattening or mild expansion, contour preserved",
+      "Location": "Ventral striatum, right nucleus accumbens; anatomical position unchanged",
+      "Intensity Profile": "T2/FLAIR hyperintensity from edema, gray-white boundaries partially blurred, no direct tumor infiltration"
+    }
+  }
+  
